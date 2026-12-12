@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.infinitocalm.app",
+      "sha256_cert_fingerprints": ["98:2C:58:3B:02:27:34:08:4B:D5:F4:D7:E6:24:8B:8D:3C:C1:51:8E:02:50:11:CE:BC:85:DB:0D:0B:F5:3B:50"]
+    }
+  }
+]
